@@ -1,38 +1,91 @@
-body{
+:root {
+  --bg: #1f2033;         
+  --bg-fundo: #181929;  
+  --painel: #272a42;
+  --painel-2: #30345a;
+  --linha: rgba(236, 235, 243, 0.12);
+  --texto: #ecebf3;
+  --suave: #a9acc7;
+  --azul: #4aa3df;        
+  --azul-forte: #0f6a9a; 
+  --rosa: #9443ff;        
+  --raio: 14px;
+  --fonte-titulo: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --fonte-texto: "DM Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
   margin: 0;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;  
-  background-color: #1f2033;
-  color: #eeeeee;
+  flex-direction: column;
+  background-color: var(--bg);
+  color: var(--texto);
+  font-family: var(--fonte-texto);
+  font-size: 1.05rem;
+  line-height: 1.65;
 }
 
-header{
+a { color: var(--azul); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a:hover { color: var(--rosa); }
+
+:focus-visible {
+  outline: 2px solid var(--rosa);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.container {
+  width: min(1040px, 100% - 48px);
+  margin-inline: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: grid;
-  grid-template-columns: 1fr auto 1fr;   /* esquerda | flor | direita */
+  grid-template-columns: 1fr auto 1fr;  
   align-items: center;
-  background-color: #40494b;
-  color: #ffffff;
-  border-bottom: 4px solid #271a0f;
-  padding: 6px 4vw;                      /* antes: 2% */
+  padding: 10px 4vw;
+  background: rgba(24, 25, 41, 0.86);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--linha);
 }
 
-.texto{
-  grid-column: 1;
-  justify-self: start;   /* esquerda */
-}
 
-.flor{
-  grid-column: 2;
+.texto {
+  justify-self: start;
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+  color: var(--texto);
+  text-decoration: none;
+}
+.texto:hover { color: var(--texto); }
+
+.flor {
   justify-self: center;
-  height: 36px;
+  height: 38px;
   width: auto;
-  max-height: 100%;
 }
-
 .pags{
   grid-column: 3;
-  justify-self: end;     /* direita */
+  justify-self: end; 
   display: flex;
   gap: 1rem;
   margin: 2px;
@@ -44,4 +97,15 @@ main{
   background-repeat: no-repeat;
   background-position: right top;
   background-size: auto 100%;     
+}
+
+.spotify iframe{
+    width: 100%;
+    max-width: 600px;  
+    height: 360px;
+    border-radius: 10px;
+}
+.spotify{
+    width: 550px; 
+    margin: 30px auto; 
 }
