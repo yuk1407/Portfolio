@@ -215,11 +215,15 @@ header {
   transform: translateY(-50%) translateX(0) scale(1);
 }
 
-main {
-  flex: 1;
-  min-width: 0;
-  background-image: url(fundo.png);
-  background-repeat: no-repeat;
-  background-position: right top;
-  background-size: auto 100%;
+.eu{
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+
+.eu img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
 }
