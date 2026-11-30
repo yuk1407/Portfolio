@@ -42,6 +42,31 @@ h1, h2, h3 {
   letter-spacing: -0.02em;
   margin: 0;
 }
+.hero { padding-top: 2.5rem; }
+
+.hero .container {
+  width: fit-content;          /* o bloco acompanha a largura do "Portfolio" */
+  margin-inline: 7vw auto;     /* ajuste o recuo da esquerda ao seu gosto */
+}
+
+.hero h3 {
+  font-family: "Shrikhand", serif;
+  font-style: italic;
+  font-weight: 350;
+  font-size: clamp(1.6rem, 3.6vw, 3rem);
+  letter-spacing: 0;
+}
+
+.hero h3:last-child { text-align: right; }
+
+.apresentacao {
+  font-family: "Anton", sans-serif;
+  font-weight: 350;
+  font-size: clamp(7rem, 24vw, 20rem);  /* ajuste o 24vw até ficar do tamanho do design */
+  line-height: 0.85;
+  letter-spacing: 0;
+  color: #fff;
+}
 
 .container {
   width: min(1040px, 100% - 48px);
@@ -200,9 +225,9 @@ main {
 }
 
 .spotify {
-  width: 550px;
+  width: 1000px;
   max-width: 100%;
-  margin: 30px auto;
+  margin: 150px auto;
 }
 
 .spotify iframe {
