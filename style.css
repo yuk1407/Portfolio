@@ -53,7 +53,7 @@ h1, h2, h3 {
   font-family: "Shrikhand", serif;
   font-style: italic;
   font-weight: 350;
-  font-size: clamp(1.6rem, 3.6vw, 3rem);
+  font-size: clamp(1.2rem, 2.6vw, 2.2rem);
   letter-spacing: 0;
 }
 
@@ -62,7 +62,7 @@ h1, h2, h3 {
 .apresentacao {
   font-family: "Anton", sans-serif;
   font-weight: 350;
-  font-size: clamp(7rem, 24vw, 20rem); 
+  font-size: clamp(5rem, 16vw, 14rem);
   line-height: 0.85;
   letter-spacing: 0;
   color: #fff;
@@ -221,16 +221,130 @@ main {
   background-image: url(fundo.png);
   background-repeat: no-repeat;
   background-position: right top;
-  background-size: auto 100%;
+  background-size: auto 1000px;
 }
 
 .spotify {
   display: flex;
-  width: min(1100px, 100%);       
-  margin: 150px auto 150px 7vw;
+  width: min(1100px, 100%);
+  margin: 150px auto 60px 7vw;
 }
 .spotify iframe {
   width: 100%;
   height: 360px;
   
 } 
+
+.resume {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 0 7vw 6rem;
+  max-width: 1100px;
+  padding-top: 5rem;
+  border-top: 2px solid rgba(236, 235, 243, 0.35);
+}
+
+.resume h1 {
+  font-family: "Shrikhand", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.8vw, 2.4rem);
+  letter-spacing: 0;
+  color: #fff;
+  margin-bottom: 1.8rem;
+}
+
+.resume p,
+.resume .item span {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  letter-spacing: 0.04em;
+  color: var(--texto);
+  margin: 0;
+}
+
+.linguagens,
+.ferramentas,
+.experiencias {
+  padding: 0 2rem;
+}
+
+.linguagens { padding-left: 0; }
+.experiencias { padding-right: 0; }
+
+.linguagens,
+.ferramentas {
+  border-right: 2px solid rgba(236, 235, 243, 0.35);
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+
+.item img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.competencias {
+  margin: 0 7vw 6rem;
+  max-width: 1100px;
+  padding-top: 5rem;
+  border-top: 2px solid rgba(236, 235, 243, 0.35);
+}
+
+.competencias h1 {
+  font-family: "Shrikhand", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.8rem, 3.4vw, 2.8rem);
+  letter-spacing: 0;
+  color: #fff;
+  margin-bottom: 2.5rem;
+}
+.competencias .lista {
+  display: grid;
+  grid-template-rows: repeat(4, auto);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 1.5rem 4rem;   
+}
+
+.competencias p {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  letter-spacing: 0.04em;
+  color: var(--texto);
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .resume {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .linguagens,
+  .ferramentas,
+  .experiencias {
+    padding: 0 3rem;
+    border-right: none;
+  }
+
+  .ferramentas,
+  .experiencias {
+    padding-top: 2.5rem;
+    border-top: 2px solid rgba(236, 235, 243, 0.35);
+  }
+
+  .competencias .lista {
+    grid-template-rows: none;
+    grid-auto-flow: row;
+  }
+}
