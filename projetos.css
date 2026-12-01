@@ -196,9 +196,8 @@ main {
   color: #fff;
 }
 
-/* ---------- Projetos ---------- */
 .projetos {
-  padding: 4rem 0;
+  padding: rem 0;
 }
 
 .container {
@@ -208,7 +207,6 @@ main {
   padding: 0 4vw(1rem, 4vw, 3rem);
 }
 
-/* Título da seção: Shrikhand */
 .projetos .omg {
   margin: 0 0 2rem;
   font-family: "Shrikhand", serif;
@@ -217,7 +215,6 @@ main {
   font-size: clamp(1.4rem, 8vw, 2.2rem);
 }
 
-/* Cards com largura limitada, mesmo se houver só um */
 .projetos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(300px, 720px));
@@ -238,6 +235,7 @@ main {
   font-family: var(--fonte-titulo);
   font-weight: 700;
   font-size: 1.25rem;
+
 }
 
 .projeto img {
