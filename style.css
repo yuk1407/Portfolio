@@ -323,28 +323,3 @@ main {
   color: var(--texto);
   margin: 0;
 }
-
-@media (max-width: 800px) {
-  .resume {
-    grid-template-columns: 1fr;
-    gap: 2.5rem;
-  }
-
-  .linguagens,
-  .ferramentas,
-  .experiencias {
-    padding: 0 3rem;
-    border-right: none;
-  }
-
-  .ferramentas,
-  .experiencias {
-    padding-top: 2.5rem;
-    border-top: 2px solid rgba(236, 235, 243, 0.35);
-  }
-
-  .competencias .lista {
-    grid-template-rows: none;
-    grid-auto-flow: row;
-  }
-}

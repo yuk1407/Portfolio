@@ -34,7 +34,6 @@ h1, h3 {
   font-weight: 400;
 }
 
-/* cabeçalho */
 header {
   position: sticky;
   top: 0;
@@ -69,7 +68,6 @@ header {
   gap: 1rem;
 }
 
-/* barra lateral */
 .layout {
   flex: 1;
   display: flex;
@@ -123,7 +121,6 @@ header {
   transform: scale(1.1);
 }
 
-/* balão que aparece ao passar o mouse */
 .contatos a::before,
 .contatos a::after {
   position: absolute;
@@ -161,11 +158,10 @@ header {
   transform: translateY(-50%) scale(1);
 }
 
-/* conteúdo */
 main {
   flex: 1;
   min-width: 0;
-  background: url(fundo.png) no-repeat right top / auto 500px;
+  background: url(fundo.png) no-repeat right top / auto 800px;
 }
 
 .sobremim {
@@ -225,4 +221,36 @@ main {
   letter-spacing: 0.04em;
   line-height: 1.7;
   text-align: center;
+}
+
+.favoritos {
+    margin-top: 60px;
+    padding: 20px;
+    text-align: left;
+}
+
+.favoritos h2 {
+    margin-bottom: 16px;
+}
+
+.fav-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); /* ajusta o número de colunas automaticamente */
+    gap: 16px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.05); /* fundo sutil para o container (opcional) */
+    border-radius: 12px;
+    max-width: 1100px;
+}
+
+.fav {
+    width: 100%;
+    aspect-ratio: 2 / 3; 
+    object-fit: cover;   
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+.fav:hover {
+    transform: scale(1.10); 
 }
