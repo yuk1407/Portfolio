@@ -323,3 +323,11 @@ main {
   color: var(--texto);
   margin: 0;
 }
+
+.nome-estilizado {
+  font-family: "Anton", sans-serif;
+  font-weight: 400; 
+  font-size: clamp(2rem, 5vw, 4rem); 
+  letter-spacing: 0.02em;
+  color: #fff;
+}
