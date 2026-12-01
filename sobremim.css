@@ -13,8 +13,6 @@
 *::before,
 *::after { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
-
 body {
   margin: 0;
   min-height: 100vh;
@@ -30,47 +28,9 @@ body {
 a { color: var(--azul); text-decoration-thickness: 1px; text-underline-offset: 3px; }
 a:hover { color: var(--rosa); }
 
-:focus-visible {
-  outline: 2px solid var(--rosa);
-  outline-offset: 3px;
-  border-radius: 4px;
-}
-
-h1, h2, h3 {
-  font-family: var(--fonte-titulo);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+h1, h3 {
   margin: 0;
-}
-.hero { padding-top: 2.5rem; }
-
-.hero .container {
-  width: fit-content;   
-  margin-inline: 7vw auto;   
-}
-
-.hero h3 {
-  font-family: "Shrikhand", serif;
-  font-style: italic;
-  font-weight: 350;
-  font-size: clamp(1.6rem, 3.6vw, 3rem);
-  letter-spacing: 0;
-}
-
-.hero h3:last-child { text-align: right; }
-
-.apresentacao {
-  font-family: "Anton", sans-serif;
-  font-weight: 350;
-  font-size: clamp(7rem, 24vw, 20rem); 
-  line-height: 0.85;
-  letter-spacing: 0;
-  color: #fff;
-}
-
-.container {
-  width: min(1040px, 100% - 48px);
-  margin-inline: auto;
+  line-height: 1.1;
 }
 
 header {
@@ -86,16 +46,14 @@ header {
   border-bottom: 1px solid var(--linha);
 }
 
-.texto {
+header .texto {
   justify-self: start;
   font-family: var(--fonte-titulo);
   font-weight: 700;
   font-size: 1.1rem;
-  letter-spacing: -0.01em;
   color: var(--texto);
   text-decoration: none;
 }
-.texto:hover { color: var(--texto); }
 
 .flor {
   justify-self: center;
@@ -166,9 +124,7 @@ header {
   transform: scale(1.1);
 }
 
-.contatos a:hover svg {
-  fill: white;
-}
+.contatos a:hover svg { fill: white; }
 
 .contatos a::before {
   content: attr(data-social);
@@ -181,13 +137,11 @@ header {
   padding: 0.5em 1em;
   border-radius: 100px;
   box-shadow: 0 5px 10px rgba(0, 0, 0, 0.05);
-
   opacity: 0;
   pointer-events: none;
   transform-origin: left center;
   transform: translateY(-50%) translateX(-40px) scale(0.3);
-  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
-              opacity 0.2s;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s;
 }
 
 .contatos a::after {
@@ -200,13 +154,11 @@ header {
   border-top: 8px solid transparent;
   border-bottom: 8px solid transparent;
   border-right: 12px solid var(--accent-color, #1e1e2f);
-
   opacity: 0;
   pointer-events: none;
   transform-origin: left center;
   transform: translateY(-50%) translateX(-30px) scale(0.3);
-  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1),
-              opacity 0.2s;
+  transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.2s;
 }
 
 .contatos a:hover::before,
@@ -215,15 +167,77 @@ header {
   transform: translateY(-50%) translateX(0) scale(1);
 }
 
-.eu{
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-  margin: 1.2rem 0;
+main {
+  flex: 1;
+  min-width: 0;
+  background-image: url(fundo.png);
+  background-repeat: no-repeat;
+  background-position: right top;
+  background-size: auto 500px;
 }
 
-.eu img {
-  width: 32px;
-  height: 32px;
-  object-fit: contain;
+.sobremim {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 3rem;
+  padding: 3rem 4vw 4rem 2rem;
+}
+
+.foto-sobre {
+  position: relative;
+  width: clamp(200px, 24vw, 300px);
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.foto-sobre img {
+  position: absolute;
+  width: 168%;
+  max-width: none;
+  left: -33%;
+  top: -5.3%;
+}
+
+.conteudo {
+  flex: 1;
+  min-width: 0;
+  max-width: 620px;
+}
+
+.titulo {
+  width: fit-content;
+  margin-bottom: 2rem;
+}
+
+.titulo h3 {
+  font-family: "Shrikhand", serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 2.2vw, 1.8rem);
+  letter-spacing: 0;
+}
+
+.titulo h3:last-child { text-align: right; }
+
+.titulo .apresentacao {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: clamp(4.5rem, 10vw, 9rem);
+  line-height: 0.85;
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.conteudo p {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  font-size: clamp(1.1rem, 1.6vw, 1.4rem);
+  letter-spacing: 0.04em;
+  line-height: 1.7;
+  text-align: center;
+  color: var(--texto);
+  margin: 0;
 }
