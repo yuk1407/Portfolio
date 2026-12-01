@@ -56,15 +56,6 @@ header {
   text-decoration: none;
 }
 
-.nome-estilizado {
-  font-family: "Anton", sans-serif;
-  font-weight: 400;
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  letter-spacing: 0.02em;
-  color: #fff;
-  text-align: right;
-}
-
 .flor {
   justify-self: center;
   height: 38px;
